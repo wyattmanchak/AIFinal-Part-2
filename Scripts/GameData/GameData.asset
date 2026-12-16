@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 05eb99737e25dff40a8fe03097fac1f1, type: 3}
+  m_Name: GameData
+  m_EditorClassIdentifier: Assembly-CSharp::GameData
+  _cameraConfiner: {fileID: 0}
+  Seed: 45489
+  Rooms:
+  - {fileID: 4244129069014022520, guid: 98b06e4ac79555346a25d2f2589587d3, type: 3}
+  - {fileID: 4244129069014022520, guid: cbf16f9e4a5b2274aaceac38824dfd33, type: 3}
+  - {fileID: 4244129069014022520, guid: a25078e8af8cccd4ea803ecdcd66e9fb, type: 3}
+  - {fileID: 4244129069014022520, guid: 4c2ef36c67d377244b7ee738db2b6352, type: 3}
+  - {fileID: 4244129069014022520, guid: 4906bbb277454f14aad80cd4330658b8, type: 3}
+  - {fileID: 4244129069014022520, guid: eae6259fc391c4c4f92a6a2d5b912143, type: 3}
+  - {fileID: 4244129069014022520, guid: eae6259fc391c4c4f92a6a2d5b912143, type: 3}
+  LastRoom: 2
+  Player: {fileID: 0}
